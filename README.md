@@ -18,7 +18,16 @@ Copy `FS25_HorsepowerBoost.zip` into your Farming Simulator 25 mods folder and e
 Run this from the repository root to package the current commit.
 
 ```sh
-git archive --format=zip --output=FS25_HorsepowerBoost.zip HEAD modDesc.xml icon_horsepowerBoost.dds scripts
+git archive --format=zip --output=FS25_HorsepowerBoost.zip HEAD modDesc.xml icon_horsepowerBoost.dds scripts LICENSE README.md
 ```
 
 The editable GIMP icon is in `artwork/`. The ZIP includes the in-game DDS icon.
+
+## License and credits
+
+The mod code is available under the [MIT License](LICENSE).
+
+- **Twenty Five** designed and playtested Horsepower Boost and adapted the icon. OpenAI Codex assisted with implementation and packaging.
+- **DigitaLink** drew the original [Tachometer](https://openclipart.org/detail/3399/tachometer), released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) through [Openclipart](https://openclipart.org/faq). The mod icon repositions the needle and adds the red “Boost” label.
+- **The Noto Project Authors** created [Noto Sans](https://github.com/notofonts/latin-greek-cyrillic), used for the icon’s “Boost” label. The font is licensed under the [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/notosans/OFL.txt).
+- **GIANTS Software** develops Farming Simulator 25 and provides the game’s scripting API and TestRunner.
