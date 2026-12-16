@@ -29,6 +29,8 @@ end
 
 local function addSettings(frame, layout)
     local header = TextElement.new(frame)
+    -- The stock frame skips named section headings when recoloring bitmap option rows.
+    header.name = "sectionHeader"
     layout:addElement(header)
     header:applyProfile("fs25_settingsSectionHeader")
     header:setText(text("hpb_settings_heading"))

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="117">
-    <author>Twenty Five</author>
-    <version>1.0.0.0</version>
+    <author>TwentyFive</author>
+    <version>1.1.0.0</version>
     <title>
         <en>Horsepower Boost</en>
     </title>
@@ -9,10 +9,18 @@
         <en><![CDATA[Ever wanted a little more power out of your tractor?  Especially when running a contract to move a full grain cart up a steep hill with an under powered tractor?
 Enable a 20% boost to be able to climb the hill and deliver the goods.
 
-Press Left Ctrl + Left Shift + B to toggle extra engine power. In the pause menu settings, set the global boost, override it per tractor, and enable or disable boost wear. Single-player.]]></en>
+Press Left Ctrl + Left Shift + B to toggle extra engine power, even while an AI worker is driving. Boost stays on when you switch vehicles. In the pause menu settings, set the global boost, override it per tractor, and enable or disable boost wear. Single-player.
+
+Changelog 1.1.0.0:
+- Boost can be toggled while an AI worker is driving.
+- Boost stays active when you leave or switch tractors.]]></en>
         <de><![CDATA[Mehr Motorleistung für deinen Traktor auf Knopfdruck, etwa wenn du bei einem Auftrag einen vollen Anhänger bergauf ziehen musst. Standardmäßig erhöht der Boost die Motorleistung um 20 %.
 
-Mit linker Strg-Taste + linker Umschalttaste + B schaltest du den Boost ein oder aus. Im Pausenmenü kannst du die globale Boost-Stärke, die Einstellung pro Traktor und den zusätzlichen Verschleiß festlegen. Einzelspieler.]]></de>
+Mit linker Strg-Taste + linker Umschalttaste + B schaltest du den Boost ein oder aus, auch wenn ein KI-Helfer fährt. Beim Fahrzeugwechsel bleibt der Boost aktiv. Im Pausenmenü kannst du die globale Boost-Stärke, die Einstellung pro Traktor und den zusätzlichen Verschleiß festlegen. Einzelspieler.
+
+Changelog 1.1.0.0:
+- Der Boost lässt sich auch während der Fahrt mit einem KI-Helfer ein- und ausschalten.
+- Der Boost bleibt beim Aussteigen oder beim Traktorwechsel aktiv.]]></de>
     </description>
     <iconFilename>icon_horsepowerBoost.dds</iconFilename>
     <multiplayer supported="false" />
