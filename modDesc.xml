@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="117">
     <author>TwentyFive</author>
-    <version>1.1.0.0</version>
+    <version>1.1.0.1</version>
     <title>
         <en>Horsepower Boost</en>
     </title>
@@ -9,14 +9,20 @@
         <en><![CDATA[Ever wanted a little more power out of your tractor?  Especially when running a contract to move a full grain cart up a steep hill with an under powered tractor?
 Enable a 20% boost to be able to climb the hill and deliver the goods.
 
-Press Left Ctrl + Left Shift + B to toggle extra engine power, even while an AI worker is driving. Boost stays on when you switch vehicles. In the pause menu settings, set the global boost, override it per tractor, and enable or disable boost wear. Single-player.
+Press Left Ctrl + Left Shift + B to toggle extra engine power, even while an AI worker is driving. Boost stays on when you switch vehicles. In the pause menu settings, set the global boost or override it per tractor. While boost is active and the engine is running, it causes extra wear. Turn off Extra engine wear in the Horsepower Boost settings to keep the power boost without the added wear. Single-player.
+
+Changelog 1.1.0.1:
+- Clarified when boost adds wear and how to turn extra wear off.
 
 Changelog 1.1.0.0:
 - Boost can be toggled while an AI worker is driving.
 - Boost stays active when you leave or switch tractors.]]></en>
         <de><![CDATA[Mehr Motorleistung für deinen Traktor auf Knopfdruck, etwa wenn du bei einem Auftrag einen vollen Anhänger bergauf ziehen musst. Standardmäßig erhöht der Boost die Motorleistung um 20 %.
 
-Mit linker Strg-Taste + linker Umschalttaste + B schaltest du den Boost ein oder aus, auch wenn ein KI-Helfer fährt. Beim Fahrzeugwechsel bleibt der Boost aktiv. Im Pausenmenü kannst du die globale Boost-Stärke, die Einstellung pro Traktor und den zusätzlichen Verschleiß festlegen. Einzelspieler.
+Mit linker Strg-Taste + linker Umschalttaste + B schaltest du den Boost ein oder aus, auch wenn ein KI-Helfer fährt. Beim Fahrzeugwechsel bleibt der Boost aktiv. Im Pausenmenü kannst du die globale Boost-Stärke festlegen oder sie pro Traktor anpassen. Solange der Boost aktiv ist und der Motor läuft, entsteht zusätzlicher Verschleiß. In den Horsepower-Boost-Einstellungen kannst du den zusätzlichen Verschleiß abschalten und den Boost weiter nutzen. Einzelspieler.
+
+Changelog 1.1.0.1:
+- Die Beschreibung erklärt, wann zusätzlicher Verschleiß entsteht und wie er sich abschalten lässt.
 
 Changelog 1.1.0.0:
 - Der Boost lässt sich auch während der Fahrt mit einem KI-Helfer ein- und ausschalten.
