@@ -4,6 +4,8 @@ Mod for Farming Simulator
 
 Give the tractor you're driving a temporary power boost for steep hills and heavy loads. The boost defaults to 20% and works on owned and borrowed contract tractors in single-player.
 
+![Horsepower Boost active while hauling a loaded grain trailer](artwork/horsepower-boost-in-game.png)
+
 ## Install and use
 
 Copy `FS25_HorsepowerBoost.zip` into your Farming Simulator 25 mods folder and enable Horsepower Boost for your save.
@@ -26,7 +28,7 @@ Run this from the repository root to package the current commit.
     trap 'rm -r -- "$staging_dir"' EXIT
     git archive --format=zip --output=FS25_HorsepowerBoost.zip HEAD modDesc.xml icon_horsepowerBoost.dds scripts
     {
-        git show HEAD:README.md
+        git show HEAD:README.md | sed '/^!\[/d'
         printf '\n## MIT License\n\n'
         git show HEAD:LICENSE
     } > "$staging_dir/README.md"
